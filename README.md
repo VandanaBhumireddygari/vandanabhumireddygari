@@ -1,4 +1,4 @@
--# 👋 Hey there! I'm Vandana  
+- 👋 Hey there! I'm Vandana  
 
 🚀 **About Me**  
 **Data Engineer | Cloud & Analytics Enthusiast | Problem Solver**  
