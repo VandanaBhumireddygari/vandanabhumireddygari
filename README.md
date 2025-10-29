@@ -1,11 +1,4 @@
-## Hi there 👋
-
-<!--
-**VandanaBhumireddygari/vandanabhumireddygari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m # 👋 Hey there! I'm Vandana  
+-# 👋 Hey there! I'm Vandana  
 
 🚀 **About Me**  
 **Data Engineer | Cloud & Analytics Enthusiast | Problem Solver**  
@@ -87,6 +80,10 @@ Git | Jenkins | Jira | Confluence
 📧 **Email:** vandanabhumireddygari@gmail.com  
 💼 **LinkedIn:** [linkedin.com/in/vandanabhumireddygari](https://www.linkedin.com/in/vandanabhumireddygari)  
 💻 **GitHub:** [github.com/vandanabhumireddygari](https://github.com/vandanabhumireddygari)  
+Improved processing speed by **30%** through data model optimization and automation.  
+- Built **Power BI dashboards** to visualize financial and operational KPIs.  
+
+---
  working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
