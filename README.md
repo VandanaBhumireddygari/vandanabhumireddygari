@@ -15,7 +15,7 @@ I’m passionate about building scalable and efficient **data platforms** that e
 ---
 
 ## 🏆 Certifications  
-🏅 **AWS Certified Cloud Practitioner**  
+🏅 **AWS Certified Cloud Practitioner, AWS Solutions Architect**  
 🏅 **Microsoft Azure (DP-900)**  
 📜 **Ongoing Learning:** Snowflake Advanced Data Engineering, Security & Governance  
 
